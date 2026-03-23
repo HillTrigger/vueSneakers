@@ -1,5 +1,0 @@
-@function rem($px, $context: 16) {
-	@return calc(round($px / $context * 1rem * 10000) / 10000);
-}
-
-
