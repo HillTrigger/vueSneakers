@@ -1,1 +1,0 @@
-import{_ as o}from"./D7DRV_8o.js";import{_ as r,c as t,b as s,o as c}from"./BgVt3Jdl.js";import"./C1R3l9pd.js";const a={};function n(_,i){const e=o;return c(),t("div",null,[s(e,{"is-favorites":!0,"is-small":!0})])}const p=r(a,[["render",n]]);export{p as default};

@@ -1,0 +1,1 @@
+import{_ as o}from"./CXGRBMXz.js";import{_ as c,c as n,b as r,o as t}from"./Cj8lxngH.js";import"./BUEaw18r.js";const s={};function _(a,l){const e=o;return t(),n("div",null,[r(e)])}const p=c(s,[["render",_]]);export{p as default};
